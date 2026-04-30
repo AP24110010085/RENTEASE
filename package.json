@@ -1,0 +1,9 @@
+{
+  "name": "rentease-root",
+  "version": "1.0.0",
+  "description": "Root package for Render deployment",
+  "scripts": {
+    "start": "npm start --prefix backend",
+    "build": "npm install --prefix backend && npm install --prefix frontend && npm run build --prefix frontend"
+  }
+}

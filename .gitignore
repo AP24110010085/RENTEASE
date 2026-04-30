@@ -1,0 +1,10 @@
+node_modules/
+mongodb-data/
+mongodb-macos-aarch64*/
+mongodb-macos-arm64*.tgz
+.env
+.DS_Store
+dist/
+build/
+coverage/
+*.log
